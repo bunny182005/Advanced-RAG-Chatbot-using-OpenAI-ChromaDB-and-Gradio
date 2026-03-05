@@ -46,11 +46,11 @@ Final Answer Generation (LLM)
 
 ## Chat Interface
 
-![Chat UI](images/chat_ui.png)
+![Chat UI](images/chatui.png)
 
 ## Retrieved Context View
 
-![Context Panel](images/context_panel.png)
+![Context Panel](images/answer.png)
 
 ---
 
@@ -164,19 +164,6 @@ http://localhost:7860
 6️⃣ Final answer is generated using retrieved context  
 
 ---
-
-# 📸 Example
-
-
-# UI Preview
-
-## Chat Interface
-
-![Chat UI](images/chatui.png)
-
-## Context Retrieval
-
-![Context Panel](images/answer.png)
 # 📜 License
 
 MIT License
